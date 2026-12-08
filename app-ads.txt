@@ -1,0 +1,4 @@
+# App-Ads.txt - Block Bonanza (Mothership Games)
+# Declared website: https://3datonement.github.io
+# Authorized reseller for this app's ad inventory:
+google.com, pub-6357905382519638, DIRECT, f08c47fec0942fa0
